@@ -24,6 +24,8 @@
 
 <p>In the second recipe, you can substitute any dye to yield that variant of reinforced glass.</p>
 
+<br></br>
+
 ***
 ### Reinforced Glass Pane
 
