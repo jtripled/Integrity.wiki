@@ -16,7 +16,13 @@
 
 <img src="https://dl.dropboxusercontent.com/s/4ucos7p7f0yr0rv/reinforced_glass_crafting_1.png" width="192" align="right">
 
+<p>Reinforced glass is an explosion-proof and difficult to mine variant of Minecraft's glass.</p>
+
+<p>In the first recipe, you may substitute any color of regular glass to craft that color of reinforced glass.</p>
+
 <img src="https://dl.dropboxusercontent.com/s/fww5d1f986ek4m9/reinforced_glass_crafting_2.png" width="192" align="right">
+
+<p>In the second recipe, you can substitute any dye to yield that variant of reinforced glass.</p>
 
 ***
 ### Reinforced Glass Pane
