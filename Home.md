@@ -9,13 +9,9 @@
 
 ![](https://dl.dropboxusercontent.com/s/g184zzf5mj0u0ej/reinforced_concrete_world.png)
 
-<p>Reinforced concrete is much like regular concrete in that it is crafted by soaking reinforced concrete powder in water.</p>
+<p>Reinforced concrete is much like regular concrete in that it is crafted by soaking reinforced concrete powder in water. There is one major difference, and that is in the crafting of the reinforced concrete powder.</p>
 
-<p>There is one major difference, and that is in the crafting of the reinforced concrete powder.</p>
-
-<p>Unlike regular concrete powder, there is no recipe for reinforced concrete powder. Instead, you drop concrete powder onto pre-placed iron bars.</p>
-
-<p>After that, the concrete powder will be reinforced by the bars.</p>
+<p>Unlike regular concrete powder, there is no recipe for reinforced concrete powder. Instead, you drop concrete powder onto pre-placed iron bars. After that, the concrete powder will be reinforced by the bars.</p>
 
 <p>Mining the reinforced concrete powder will yield one iron bar, and the original concrete powder used to make it.</p>
 
