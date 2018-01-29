@@ -32,6 +32,10 @@
 
 <img src="https://dl.dropboxusercontent.com/s/xl5mezp1535klvy/reinforced_door_crafting.png" width="192" align="right">
 
+<p>The reinforced door is behaviorally identical to Minecraft's iron door. It is simply stronger.</p>
+
+<p>Any color of concrete powder can be used in the crafting of a reinforced door to yield that color of door.</p>
+
 ***
 ### Reinforced Trapdoor
 
