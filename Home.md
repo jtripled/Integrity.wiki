@@ -14,20 +14,30 @@
 
 ![](https://dl.dropboxusercontent.com/s/0a63nobt1jeauhv/reinforced_glass_world.png)
 
+<img src="https://dl.dropboxusercontent.com/s/4ucos7p7f0yr0rv/reinforced_glass_crafting_1.png" width="192" align="right">
+
+<img src="https://dl.dropboxusercontent.com/s/fww5d1f986ek4m9/reinforced_glass_crafting_2.png" width="192" align="right">
+
 ***
 ### Reinforced Glass Pane
 
-![](https://dl.dropboxusercontent.com/s/5n306jcotk8mmji/reinforced_glass_pane_world.png)
+![](https://dl.dropboxusercontent.com/s/3ye182hba5ahmvs/reinforced_glass_pane_crafting.png)
+
+<img src="https://dl.dropboxusercontent.com/s/fww5d1f986ek4m9/reinforced_glass_crafting_2.png" width="192" align="right">
 
 ***
 ### Reinforced Door
 
 ![](https://dl.dropboxusercontent.com/s/5xqcrvb2axn9fyr/reinforced_door_world.png)
 
+<img src="https://dl.dropboxusercontent.com/s/xl5mezp1535klvy/reinforced_door_crafting.png" width="192" align="right">
+
 ***
 ### Reinforced Trapdoor
 
 ![](https://dl.dropboxusercontent.com/s/t6iq8wv8h6e05ud/reinforced_trapdoor_world.png)
+
+<img src="https://dl.dropboxusercontent.com/s/5vo50523622gydf/reinforced_trapdoor_crafting.png" width="192" align="right">
 
 ***
 ### Other Changes
