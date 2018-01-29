@@ -39,6 +39,10 @@
 
 <img src="https://dl.dropboxusercontent.com/s/5vo50523622gydf/reinforced_trapdoor_crafting.png" width="192" align="right">
 
+<p>Reinforced trapdoors behave identically to vanilla iron trapdoors. However, they are much stronger.</p>
+
+<p>When crafting the reinforced trapdoor, you may substitute any color of concrete powder to receive that color of trapdoor.</p>
+
 ***
 ### Other Changes
 
