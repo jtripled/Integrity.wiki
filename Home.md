@@ -21,9 +21,13 @@
 ***
 ### Reinforced Glass Pane
 
-![](https://dl.dropboxusercontent.com/s/3ye182hba5ahmvs/reinforced_glass_pane_crafting.png)
+![](https://dl.dropboxusercontent.com/s/5n306jcotk8mmji/reinforced_glass_pane_world.png)
 
-<img src="https://dl.dropboxusercontent.com/s/fww5d1f986ek4m9/reinforced_glass_crafting_2.png" width="192" align="right">
+<img src="https://dl.dropboxusercontent.com/s/3ye182hba5ahmvs/reinforced_glass_pane_crafting.png" width="192" align="right">
+
+<p>Reinforced glass panes are slightly less strong that a full block of reinforced glass. This does not mean they are weak by any means.</p>
+
+<p>Use any color of reinforced glass in the recipe to obtain that color pane.</p>
 
 ***
 ### Reinforced Door
