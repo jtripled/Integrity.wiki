@@ -7,17 +7,27 @@
 ***
 ### Reinforced Concrete
 
+![](https://dl.dropboxusercontent.com/s/g184zzf5mj0u0ej/reinforced_concrete_world.png)
+
 ***
 ### Reinforced Glass
+
+![](https://dl.dropboxusercontent.com/s/0a63nobt1jeauhv/reinforced_glass_world.png)
 
 ***
 ### Reinforced Glass Pane
 
+![](https://dl.dropboxusercontent.com/s/5n306jcotk8mmji/reinforced_glass_pane_world.png)
+
 ***
 ### Reinforced Door
 
+![](https://dl.dropboxusercontent.com/s/5xqcrvb2axn9fyr/reinforced_door_world.png)
+
 ***
 ### Reinforced Trapdoor
+
+![](https://dl.dropboxusercontent.com/s/t6iq8wv8h6e05ud/reinforced_trapdoor_world.png)
 
 ***
 ### Other Changes
